@@ -227,7 +227,7 @@ FastAPI automatically returns structured validation errors when input is invalid
 * Docker deployment
 
 ---
-## 🤖 AI Tools Usage
+## AI Tools Usage
 
 ### Tools Used
 
