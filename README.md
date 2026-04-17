@@ -100,10 +100,10 @@ Example response:
 
 # Project Structure
 
-finance-dashboard-backend
+finance-dashboard-backend/
 │
-├── app
-│   ├── routes
+├── app/
+│   ├── routes/
 │   │   ├── users.py
 │   │   ├── records.py
 │   │   └── dashboard.py
@@ -116,6 +116,7 @@ finance-dashboard-backend
 ├── finance.db
 ├── requirements.txt
 └── README.md
+
 
 ---
 
@@ -226,6 +227,51 @@ FastAPI automatically returns structured validation errors when input is invalid
 * Docker deployment
 
 ---
+## 🤖 AI Tools Usage
+
+### Tools Used
+
+* ChatGPT (Primary)
+
+---
+
+### How AI Tools Helped
+
+I used ChatGPT throughout the development process to improve productivity and accelerate implementation. Specifically:
+
+* Generated initial UI components for the portfolio pages
+* Assisted in building the blog system (list view and detail page)
+* Helped implement admin portal features such as login and blog CRUD operations
+* Provided guidance for managing state using localStorage
+* Helped debug issues and improve code structure
+
+---
+
+### Code Contribution Breakdown
+
+* AI-assisted code: ~60–70%
+* Manually written and modified code: ~30–40%
+
+Most AI-generated code was reviewed, customized, and integrated into the project to meet specific requirements.
+
+---
+
+### Understanding of AI-Generated Code
+
+I ensured that I fully understood all AI-generated code before using it. I reviewed, modified, and tested each component to ensure:
+
+* Correct functionality
+* Clean structure
+* Alignment with project requirements
+
+I am confident in explaining and extending every part of the implementation.
+
+---
+
+### Summary
+
+AI tools were used as a development assistant to speed up coding and problem-solving, while all final decisions, structure, and customization were handled manually.
+
 
 # Conclusion
 
